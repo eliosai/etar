@@ -13,7 +13,7 @@ license = "MIT AND GPL-2.0-only AND Unlicense"
 
 [workspace.dependencies]
 etar = { path = ".", version = "0.2.1" }
-afl = "0.18.2"
+afl = "0.19.0"
 astral-tokio-tar = "0.6.2"
 async-compression = { version = "0.4.42", default-features = false, features = ["tokio", "zstd", "zstdmt"] }
 bytes = "1.11"
